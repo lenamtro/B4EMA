@@ -154,7 +154,7 @@ No existen diferencias estadísticamente significativas en el perfil demográfic
 
 **Hipótesis alternativa:**
 
-Existen diferencias estadísticamente significativas en al menos una de las variables clínicas, analíticas o hereditarias entre ambas patologías, reflejando mecanismos biológicos distintos.
+Existen diferencias estadísticamente significativas en las variables clínicas, analíticas o hereditarias entre ambas patologías, reflejando mecanismos biológicos distintos.
 
 # **Materiales y métodos**.
 
